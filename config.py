@@ -5,14 +5,14 @@ load_dotenv("../config.env", override=True)
 load_dotenv("config.env", override=True) 
 
 class Config:
-    API_ID = int(os.environ.get("API_ID", 0))
-    API_HASH = os.environ.get("API_HASH", "")
+    API_ID = int(os.environ.get("API_ID", 28891870))
+    API_HASH = os.environ.get("API_HASH", "ffc3794690bf254d2867ac58fd293a60")
     BOT_TOKEN = os.environ.get("BOT_TOKEN", "")
-    DATABASE_URL = os.environ.get("DATABASE_URL", "")
-    DATABASE_NAME = os.environ.get("DATABASE_NAME", "ebotz")
-    OWNER_ID = int(os.environ.get("OWNER_ID", 0))
+    DATABASE_URL = os.environ.get("DATABASE_URL", "mongodb+srv://raj:krishna@cluster0.eq8xrjs.mongodb.net/")
+    DATABASE_NAME = os.environ.get("DATABASE_NAME", "posterebotz")
+    OWNER_ID = int(os.environ.get("OWNER_ID", 7660990923))
     SUDO_USERS = (
-        list(map(int, os.environ.get("SUDO_USERS", "").split()))
+        list(map(int, os.environ.get("SUDO_USERS", "5943264505").split()))
         if os.environ.get("SUDO_USERS")
         else []
     )
@@ -22,7 +22,7 @@ class Config:
         else []
     )
     # For Koyeb/render 
-    WEB_SERVER = os.environ.get("WEB_SERVER", "false").lower() == "true" # Set True if deploying on koyeb/render else False
+    WEB_SERVER = os.environ.get("WEB_SERVER", "false").lower() == "false" # Set True if deploying on koyeb/render else False
     PING_URL = os.environ.get("PING_URL", "") # koyeb/render's base url
     PING_TIME = int(os.environ.get("PING_TIME", 300))
     PORT = int(os.environ.get("PORT", 8080))
